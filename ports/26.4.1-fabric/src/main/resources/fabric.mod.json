@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "disabledspawns",
+  "version": "${version}",
+  "name": "Disabled Spawns",
+  "description": "Lets modpack authors stop chosen mobs from spawning, by dimension, biome and spawn reason.",
+  "authors": ["doolecg"],
+  "license": "MIT",
+  "icon": "disabledspawns_icon.png",
+  "environment": "*",
+  "mixins": ["disabledspawns.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25"
+  }
+}

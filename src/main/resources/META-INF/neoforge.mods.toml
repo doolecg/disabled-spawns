@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="disabledspawns"
+version="${version}"
+displayName="Disabled Spawns"
+authors="doolecg"
+iconFile="disabledspawns_icon.png"
+description='''Lets modpack authors stop chosen mobs from spawning, by dimension, biome and spawn reason.'''
+
+[[mixins]]
+config="disabledspawns.mixins.json"
+
+[[dependencies.disabledspawns]]
+    modId="minecraft"
+    type="required"
+    versionRange="[${minecraft_version}]"
+    ordering="NONE"
+    side="BOTH"
