@@ -6,6 +6,7 @@
 <a href="https://www.curseforge.com/minecraft/mc-mods/disabled-spawns"><img src="https://img.shields.io/curseforge/dt/1855775?style=flat-square&label=downloads&labelColor=0f1113&color=2EA043" alt="Downloads on CurseForge"></a>
 <a href="https://www.curseforge.com/minecraft/mc-mods/disabled-spawns/files"><img src="https://img.shields.io/badge/Minecraft-26.4.1-2EA043?style=flat-square&labelColor=0f1113" alt="Minecraft 26.4.1"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-2EA043?style=flat-square&labelColor=0f1113" alt="MIT licence"></a>
+<a href="https://discord.gg/2vVK69Byt2"><img src="https://img.shields.io/badge/Discord-join-2EA043?style=flat-square&labelColor=0f1113" alt="Join the Discord"></a>
 </p>
 
 <table>
